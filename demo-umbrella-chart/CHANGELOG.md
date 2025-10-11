@@ -2,6 +2,8 @@
 
 All notable changes to the demo-umbrella-chart will be documented in this file.
 
+## [0.1.14](https://github.com/phongthien99/helm-example/compare/demo-umbrella-chart/v0.1.13...demo-umbrella-chart/v0.1.14) (2025-10-11)
+
 ## 0.1.13 (2025-10-11)
 
 
