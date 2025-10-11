@@ -2,6 +2,15 @@
 
 All notable changes to the demo-umbrella-chart will be documented in this file.
 
+## [0.1.20](https://github.com/phongthien99/helm-example/compare/demo-umbrella-chart/v0.1.18...demo-umbrella-chart/v0.1.20) (2025-10-11)
+
+
+### Bug Fixes
+
+* chart ([fe1cf77](https://github.com/phongthien99/helm-example/commit/fe1cf7775e04a814d555fb5de73da41f4173ed33))
+
+## [0.1.19](https://github.com/phongthien99/helm-example/compare/demo-umbrella-chart/v0.1.18...demo-umbrella-chart/v0.1.19) (2025-10-11)
+
 ## [0.1.18](https://github.com/phongthien99/helm-example/compare/demo-umbrella-chart/v0.1.15...demo-umbrella-chart/v0.1.18) (2025-10-11)
 
 ## [0.1.17](https://github.com/phongthien99/helm-example/compare/demo-umbrella-chart/v0.1.15...demo-umbrella-chart/v0.1.17) (2025-10-11)
