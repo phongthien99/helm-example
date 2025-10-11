@@ -1,6 +1,6 @@
 {
   "name": "helm-learning-monorepo",
-  "version": "0.1.7",
+  "version": "0.1.10",
   "private": true,
   "description": "Helm charts monorepo with release-it",
   "scripts": {

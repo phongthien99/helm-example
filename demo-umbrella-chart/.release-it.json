@@ -10,7 +10,7 @@
     "getLatestTagFromAllRefs": true,
     "requireCleanWorkingDir": false,
     "preset": "angular",
-    "changelog": "git log --pretty=format:'* %s (%h)' ${from:-$(git rev-list --max-parents=0 HEAD)}...${to} -- demo-umbrella-chart"
+    "changelog": "git log --pretty=format:'* %s (%h)' ${from}...${to} -- demo-umbrella-chart"
   },
   "github": {
     "release": true,
