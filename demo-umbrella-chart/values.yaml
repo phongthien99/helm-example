@@ -14,5 +14,4 @@ redis:
     password: "redisSecret123"
   replica:
     replicaCount: 2
-
-
+# chore
