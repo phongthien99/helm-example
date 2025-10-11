@@ -1,0 +1,17 @@
+{
+  "name": "helm-learning-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Helm charts monorepo with release-it",
+  "scripts": {
+    "release": "./scripts/release-chart.sh",
+    "release:demo-umbrella": "./scripts/release-chart.sh demo-umbrella-chart",
+    "release:whoami": "./scripts/release-chart.sh whoami",
+    "list-charts": "find . -name 'Chart.yaml' -not -path './node_modules/*' -not -path './dist/*' | sed 's|./||' | sed 's|/Chart.yaml||' | sort"
+  },
+  "devDependencies": {
+    "release-it": "^17.0.0",
+    "@release-it/bumper": "^6.0.0",
+    "@release-it/conventional-changelog": "^8.0.0"
+  }
+}

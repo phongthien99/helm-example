@@ -1,0 +1,9 @@
+dependencies:
+- name: mariadb
+  repository: https://charts.bitnami.com/bitnami
+  version: 18.0.3
+- name: redis
+  repository: https://charts.bitnami.com/bitnami
+  version: 19.0.2
+digest: sha256:aff5924818409eec1202291873b19c97b041e4986c1094f1de6eb55b6a5ae29c
+generated: "2025-09-27T17:30:59.763777026+07:00"

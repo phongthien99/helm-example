@@ -1,0 +1,18 @@
+mariadb:
+  auth:
+    rootPassword: "rootpass123"
+    username: "myuser"
+    password: "mypassword"
+    database: "mydb"
+  primary:
+    persistence:
+      enabled: true
+      size: 10Gi
+
+redis:
+  auth:
+    password: "redisSecret123"
+  replica:
+    replicaCount: 2
+
+

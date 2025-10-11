@@ -1,0 +1,53 @@
+{
+  "npm": {
+    "publish": false
+  },
+  "git": {
+    "tagName": "demo-umbrella-chart/v${version}",
+    "tagMatch": "demo-umbrella-chart/v*",
+    "commitMessage": "chore(demo-umbrella-chart): release v${version}",
+    "tagAnnotation": "Release demo-umbrella-chart v${version}",
+    "getLatestTagFromAllRefs": true,
+    "requireCleanWorkingDir": false,
+    "preset": "angular",
+    "changelog": "git log --pretty=format:'* %s (%h)' ${from}...${to} -- demo-umbrella-chart"
+  },
+  "github": {
+    "release": true,
+    "releaseName": "demo-umbrella-chart v${version}",
+    "releaseNotes": "See CHANGELOG.md for details"
+  },
+  "hooks": {
+    "before:init": [
+      "echo '🚀 Starting release for demo-umbrella-chart'",
+      "helm lint ."
+    ],
+    "after:bump": [
+      "helm package . -d ../dist/",
+      "git add Chart.yaml"
+    ],
+    "after:git:release": "echo '✅ demo-umbrella-chart v${version} released'"
+  },
+  "plugins": {
+    "@release-it/bumper": {
+      "in": {
+        "file": "Chart.yaml",
+        "path": "version"
+      },
+      "out": {
+        "file": "Chart.yaml",
+        "path": "version"
+      }
+    },
+    "@release-it/conventional-changelog": {
+      "preset": {
+        "name": "conventionalcommits"
+      },
+      "infile": "CHANGELOG.md",
+      "header": "# Changelog\n\nAll notable changes to the demo-umbrella-chart will be documented in this file.",
+      "gitRawCommitsOpts": {
+        "path": "."
+      }
+    }
+  }
+}
