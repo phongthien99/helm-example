@@ -96,5 +96,4 @@ fi
 
 echo "Releasing $CHART_NAME..."
 echo "Running from directory: $CHART_NAME/"
-cd "$CHART_NAME"
-release-it --config .release-it.json "$@"
+npx release-it --config ./$CHART_NAME/.release-it.json

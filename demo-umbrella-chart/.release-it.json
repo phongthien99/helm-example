@@ -20,22 +20,23 @@
   "hooks": {
     "before:init": [
       "echo '🚀 Starting release for demo-umbrella-chart'",
-      "helm lint ."
+      "helm dependency update ./demo-umbrella-chart",
+      "helm lint ./demo-umbrella-chart"
     ],
     "after:bump": [
-      "helm package . -d ../dist/",
-      "git add Chart.yaml"
+      "helm package ./demo-umbrella-chart -d ./dist/",
+      "git add ./demo-umbrella-chart/Chart.yaml"
     ],
     "after:git:release": "echo '✅ demo-umbrella-chart v${version} released'"
   },
   "plugins": {
     "@release-it/bumper": {
       "in": {
-        "file": "Chart.yaml",
+        "file": "./demo-umbrella-chart/Chart.yaml",
         "path": "version"
       },
       "out": {
-        "file": "Chart.yaml",
+        "file": "./demo-umbrella-chart/Chart.yaml",
         "path": "version"
       }
     },
@@ -43,7 +44,7 @@
       "preset": {
         "name": "conventionalcommits"
       },
-      "infile": "CHANGELOG.md",
+      "infile": "./demo-umbrella-chart/CHANGELOG.md",
       "header": "# Changelog\n\nAll notable changes to the demo-umbrella-chart will be documented in this file.",
       "gitRawCommitsOpts": {
         "path": "."
