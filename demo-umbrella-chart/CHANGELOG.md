@@ -2,6 +2,20 @@
 
 All notable changes to the demo-umbrella-chart will be documented in this file.
 
+## 0.1.13 (2025-10-11)
+
+
+### Bug Fixes
+
+* ci/cd ([3f5135f](https://github.com/phongthien99/helm-example/commit/3f5135f0de7bcc4f09ff20a8e09ec59b2e9a2057))
+
+## 0.1.12 (2025-10-11)
+
+
+### Bug Fixes
+
+* ci/cd ([3f5135f](https://github.com/phongthien99/helm-example/commit/3f5135f0de7bcc4f09ff20a8e09ec59b2e9a2057))
+
 ## 0.1.11 (2025-10-11)
 
 
