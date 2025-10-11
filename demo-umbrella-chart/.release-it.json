@@ -13,7 +13,7 @@
     "changelog": "git log --pretty=format:'* %s (%h)' ${from}...${to} -- demo-umbrella-chart"
   },
   "github": {
-    "release": true,
+    "release": false,
     "releaseName": "demo-umbrella-chart v${version}",
     "releaseNotes": "echo 'See CHANGELOG.md for details'"
   },
