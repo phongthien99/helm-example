@@ -40,9 +40,7 @@
       }
     },
     "@release-it/conventional-changelog": {
-      "preset": {
-        "name": "conventionalcommits"
-      },
+      "preset": "angular",
       "infile": "./demo-umbrella-chart/CHANGELOG.md",
       "header": "# Changelog\n\nAll notable changes to the demo-umbrella-chart will be documented in this file.",
       "gitRawCommitsOpts": {
